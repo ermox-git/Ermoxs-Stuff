@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "grappler",
+  "version": "${version}",
+  "name": "Grappler",
+  "description": "A chain grappler that pulls you to blocks and mobs toward you.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.grappler.GrapplerMod"
+    ],
+    "client": [
+      "com.example.grappler.GrapplerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
